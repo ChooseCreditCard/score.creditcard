@@ -4,22 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>Score.Creditcard – Credit Scores & Card Eligibility Explained</title>
-  <meta name="description" content="Understand how credit scores work, which factors matter most, and how your score affects credit-card approvals, limits and interest rates." />
+  <title>Score.Creditcard – How Credit Scores Really Work</title>
+  <meta name="description" content="Understand how credit scores are calculated, what affects them, how cards influence your score, and the common myths. Neutral, educational—no financial advice." />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://score.creditcard/" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Score.Creditcard – Credit-Score Basics for Card Users" />
-  <meta property="og:description" content="Independent overview of credit-score factors, myths and how card behaviour influences your score over time." />
+  <meta property="og:title" content="Score.Creditcard – Credit Score Factors Explained" />
+  <meta property="og:description" content="Clear, neutral explanation of credit score factors, utilization, age, inquiries and how credit cards shape your score." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://score.creditcard/" />
   <meta property="og:image" content="https://choose.creditcard/preview.png?utm_source=score.creditcard&utm_medium=referral&utm_campaign=og_image" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Score.Creditcard – Credit Scores & Credit Cards" />
-  <meta name="twitter:description" content="Learn how credit scores are calculated, how card usage affects them, and what to review before applying for new cards." />
+  <meta name="twitter:title" content="Score.Creditcard – How Credit Scores Work" />
+  <meta name="twitter:description" content="Learn how scores are calculated and how credit cards influence approvals and limits." />
   <meta name="twitter:image" content="https://choose.creditcard/preview.png?utm_source=score.creditcard&utm_medium=referral&utm_campaign=twitter_image" />
 
   <!-- GA4 -->
@@ -31,12 +31,13 @@
     gtag('config', 'G-64FE63JQ3H');
   </script>
 
-  <!-- Tailwind for utility classes -->
+  <!-- Tailwind -->
   <script src="https://cdn.tailwindcss.com"></script>
 
   <!-- Shared minisite styles -->
   <link rel="stylesheet" href="./styles.css" />
 </head>
+
 <body class="bg-slate-950 text-slate-100">
   <header class="site-header">
     <div class="nav-inner max-w-6xl">
@@ -44,18 +45,20 @@
         <div class="cc-logo">CC</div>
         <div class="brand-text">
           <div class="brand-title">Score.Creditcard</div>
-          <div class="brand-subtitle">Credit Scores & Card Eligibility</div>
+          <div class="brand-subtitle">Credit Score Basics</div>
         </div>
       </div>
-      <nav class="nav-links" aria-label="Page navigation">
+
+      <nav class="nav-links">
         <a href="#overview">Overview</a>
         <a href="#factors">Score Factors</a>
-        <a href="#compare">Compare</a>
+        <a href="#cards">Cards &amp; Scores</a>
       </nav>
     </div>
   </header>
 
   <main class="cc-page">
+
     <!-- Breadcrumb -->
     <div class="cc-breadcrumb">
       <a href="https://choose.creditcard/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=breadcrumb">Home</a>
@@ -66,9 +69,11 @@
     <!-- Hero -->
     <section class="hero">
       <div class="hero-content">
-        <h1>How Credit Scores Interact With Your Credit Cards</h1>
+        <h1>How Credit Scores Work — And How Cards Influence Them</h1>
         <p class="hero-lead">
-          Credit scores summarise your past and present borrowing behaviour into a single number. This page explains how that number is built and how it affects card approvals, limits and pricing.
+          Credit scores are calculated from a mix of payment history, utilization, age of accounts,
+          new credit and overall credit mix. This page breaks down how each factor works and why
+          responsible card use can help build (or rebuild) a score.
         </p>
         <a class="cta" href="https://choose.creditcard/credit-score/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=hero_cta">
           Visit the Credit Score hub
@@ -78,147 +83,124 @@
 
     <!-- Overview -->
     <section id="overview" class="section">
-      <h2>What a Credit Score Really Measures</h2>
-      <p>A credit score is a numeric summary of how you have handled borrowed money in the past. It is built from information in your credit report: payment history, balances, limits and the age and mix of your accounts.</p>
-      <p>Card issuers use scores as one of several inputs when deciding whether to approve you, what limit to offer and what interest rate or product tier to assign.</p>
-    </section>
+      <h2>What a Credit Score Actually Measures</h2>
+      <p>
+        A credit score isn't a measure of wealth or income. It’s a statistical prediction of
+        how likely you are to repay borrowed money. Scores are built from the patterns in your
+        past behaviour with credit products — mainly credit cards, loans, and other accounts.
+      </p>
 
-    <!-- Factors -->
-    <section id="factors" class="section">
-      <h2>Main Score Factors and Why They Matter</h2>
-      <p>Different scoring models weigh factors slightly differently, but most group the information into a few broad categories.</p>
-      <ul class="list">
-        <li><strong>Payment history:</strong> On-time vs late or missed payments over time.</li>
-        <li><strong>Utilisation:</strong> How much of your available credit you are using.</li>
-        <li><strong>Length of history:</strong> How long your accounts have been open.</li>
-        <li><strong>New credit:</strong> Recent applications and newly opened accounts.</li>
-        <li><strong>Credit mix:</strong> The variety of products you use, such as cards, loans or other lines.</li>
+      <p>
+        The system varies between countries, but the building blocks are nearly always similar:
+      </p>
+
+      <ul>
+        <li>On-time payments</li>
+        <li>How much of your limit you use</li>
+        <li>How long you’ve held accounts</li>
+        <li>Recent hard inquiries</li>
+        <li>Your mix of credit types</li>
       </ul>
     </section>
 
-    <section class="section">
-      <h2>How Credit-Card Behaviour Influences Your Score</h2>
-      <p>Credit cards are often the most active items on a credit report. Regular use, followed by on-time payments, can demonstrate responsible behaviour and help build a stronger profile over time.</p>
-      <p>High utilisation, repeated late payments or frequent limit-maxing can send the opposite signal, even if you have never missed a payment on other products.</p>
+    <!-- Score Factors -->
+    <section id="factors" class="section">
+      <h2>The Five Major Score Factors</h2>
+
+      <p><strong>1. Payment history</strong> — the strongest factor. Late or missed payments
+        can have a long-lasting impact.</p>
+
+      <p><strong>2. Utilization</strong> — how much of your credit limit you use. Many models
+        prefer consistent low utilisation (e.g., under 30%).</p>
+
+      <p><strong>3. Account age</strong> — older accounts help because they show stability.</p>
+
+      <p><strong>4. New credit</strong> — too many recent applications create short-term score drops.</p>
+
+      <p><strong>5. Credit mix</strong> — having different product types (card + installment loan)
+        can help long-term.</p>
     </section>
 
-    <section class="section">
-      <h2>Common Myths About Scores and Cards</h2>
-      <p>Many myths circulate around credit scores. For example, some people believe you must carry a balance to build a score, or that closing a card instantly destroys your profile. In reality, models look at a broader pattern over time.</p>
-      <p>Focusing on consistent, predictable behaviour generally matters more than any single tactical move or “trick”.</p>
-    </section>
+    <!-- Cards & Scores -->
+    <section id="cards" class="section">
+      <h2>How Credit Cards Influence Your Score</h2>
 
-    <section class="section">
-      <h2>Improving Your Profile Before Applying</h2>
-      <p>Before applying for new cards, many people focus on lowering utilisation, paying down volatile balances and spacing out applications. These steps can reduce risk signals and make your profile easier for issuers to approve.</p>
-      <p>Checking your own reports for errors is also important — incorrect data can push your score down unnecessarily until it is corrected.</p>
-    </section>
+      <ul>
+        <li>Cards help establish long credit history.</li>
+        <li>Low utilisation signals responsible behaviour.</li>
+        <li>On-time card payments build the strongest positive signals.</li>
+        <li>Multiple cards increase total limits → lowers utilization ratio.</li>
+        <li>But too many applications in short time can temporarily reduce scores.</li>
+      </ul>
 
-    <!-- Comparison block -->
-    <section id="compare" class="section">
-      <h2>Score-Related Questions to Review Before Choosing a Card</h2>
-      <div class="table-wrap">
-        <table class="table">
-          <thead>
-            <tr>
-              <th>Area</th>
-              <th>What to Check</th>
-              <th>Why It Matters</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Minimum score guidance</td>
-              <td>Typical score ranges for the card</td>
-              <td>Helps avoid applying far above or below the product’s target band.</td>
-            </tr>
-            <tr>
-              <td>Impact of utilisation</td>
-              <td>How new limits change your overall ratio</td>
-              <td>New cards can either relieve or worsen utilisation pressure.</td>
-            </tr>
-            <tr>
-              <td>Number of recent applications</td>
-              <td>Hard inquiries in the last 6–12 months</td>
-              <td>Clustering applications can temporarily lower scores.</td>
-            </tr>
-            <tr>
-              <td>Product type</td>
-              <td>Beginner, student, secured, mainstream, premium</td>
-              <td>Each type is calibrated to different score segments.</td>
-            </tr>
-            <tr>
-              <td>Issuer policies</td>
-              <td>Internal rules around limits and exposure</td>
-              <td>Some issuers are more conservative at given score levels.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="small">
-        For broader credit-score guides and explanations, see the
-        <a href="https://choose.creditcard/credit-score/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=comparison_section">
-          Credit Score hub on Choose.Creditcard
-        </a>.
+      <p>
+        A card is often the easiest and fastest way to build or rebuild credit — if used responsibly.
       </p>
     </section>
 
     <!-- Cluster links -->
     <section class="section">
-      <h2>Explore Related Credit-Profile Microsites</h2>
+      <h2>Explore Related Credit Score Minisites</h2>
+
       <div class="cluster-grid">
+
         <a class="cluster-card" href="https://creditscore.creditcard/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=cluster_creditscore">
           <h3>CreditScore.Creditcard</h3>
-          <p>Deeper dive into how scores are calculated.</p>
+          <p>Deeper breakdown of all score factors and how they are weighted.</p>
         </a>
-        <a class="cluster-card" href="https://improved.creditcard/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=cluster_improved">
-          <h3>Improved.Creditcard</h3>
-          <p>Practical steps to strengthen your credit profile.</p>
-        </a>
-        <a class="cluster-card" href="https://limits.creditcard/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=cluster_limits">
-          <h3>Limits.Creditcard</h3>
-          <p>How credit limits and utilisation interact with scores.</p>
-        </a>
-        <a class="cluster-card" href="https://applications.creditcard/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=cluster_applications">
-          <h3>Applications.Creditcard</h3>
-          <p>What happens when issuers pull and read your score.</p>
-        </a>
+
         <a class="cluster-card" href="https://creditbuilder.creditcard/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=cluster_creditbuilder">
           <h3>CreditBuilder.Creditcard</h3>
-          <p>Cards and tools designed to help build or rebuild credit.</p>
+          <p>Tools and secured cards for rebuilding low or thin credit files.</p>
         </a>
+
+        <a class="cluster-card" href="https://securedcard.creditcard/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=cluster_securedcard">
+          <h3>SecuredCard.Creditcard</h3>
+          <p>Deposit-backed cards designed for beginners and recovery.</p>
+        </a>
+
+        <a class="cluster-card" href="https://studentcard.creditcard/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=cluster_studentcard">
+          <h3>StudentCard.Creditcard</h3>
+          <p>Student cards as the first step in building a long-term score.</p>
+        </a>
+
+        <a class="cluster-card" href="https://approval.creditcard/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=cluster_approval">
+          <h3>Approval.Creditcard</h3>
+          <p>How issuers evaluate applications and what affects approvals.</p>
+        </a>
+
       </div>
     </section>
 
-    <!-- Collection section -->
+    <!-- Collection / Hub Snippet -->
     <section class="section">
       <h2>Part of The CreditCard Collection</h2>
       <p class="small">
-        Score.Creditcard is part of <strong>The CreditCard Collection</strong>, a network of focused microsites operated by ronarn AS. Each site covers one aspect of the relationship between credit cards, credit scores and day-to-day payments.
-      </p>
-      <p class="small">
-        This page is educational only and does not provide personalised financial advice. Score models and practices differ by country and provider, so always refer to local documentation and official credit-reporting agencies for precise details.
+        Score.Creditcard is part of a structured network of educational minisites by ronarn AS.
+        Each one covers a single concept: credit scores, travel rewards, protections, cashback,
+        technology and more — all pointing back to the main comparison hubs.
       </p>
 
-      <!-- REQUIRED HUB SNIPPET – Credit Score hub -->
       <div class="hub-link">
         <a href="https://choose.creditcard/credit-score/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=minisite_to_hub"
-           class="text-sm text-slate-600 hover:text-slate-900">
-          Learn more at the Credit Score hub
+           class="text-sm text-slate-500 hover:text-slate-200">
+          Visit the Credit Score hub at Choose.Creditcard
         </a>
       </div>
     </section>
 
     <!-- Bottom CTA -->
     <section class="section">
-      <h2>Ready to Explore Credit-Score Guides in More Depth?</h2>
+      <h2>Ready to Learn More About Scores?</h2>
       <p class="small">
-        Use Score.Creditcard to understand the big picture — then visit the dedicated Credit Score hub for structured guides, FAQs and related minisites.
+        Use Score.Creditcard to understand the underlying mechanics — then browse the full
+        Credit-Score hub for related guides and score-building products.
       </p>
       <a class="cta" href="https://choose.creditcard/credit-score/?utm_source=score.creditcard&utm_medium=referral&utm_campaign=bottom_cta">
-        Go to the Credit Score hub
+        Explore the Credit Score hub
       </a>
     </section>
+
   </main>
 
   <footer class="mini-footer">
@@ -227,5 +209,6 @@
       Contact: <a href="mailto:support@cc.creditcard">support@cc.creditcard</a>
     </p>
   </footer>
+
 </body>
 </html>
